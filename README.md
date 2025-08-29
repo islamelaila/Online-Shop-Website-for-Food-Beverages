@@ -29,8 +29,12 @@ Online-Shop-Website-for-Food-Beverages/
 ---
 
 ## 🖼️ Preview
-![Website Preview](assets/preview.png)  
-*(You can replace this screenshot with your own preview image)*
+<img width="1902" height="984" alt="image" src="https://github.com/user-attachments/assets/2a2fc93a-c7d0-4866-bf3e-5a80299e9a98" />
+<img width="1902" height="980" alt="image" src="https://github.com/user-attachments/assets/cc2c8b07-894c-43e5-99f1-4b663bfff33b" />
+<img width="1889" height="936" alt="image" src="https://github.com/user-attachments/assets/cf20c94e-820f-434f-8432-b44b21a67520" />
+<img width="1889" height="986" alt="image" src="https://github.com/user-attachments/assets/eb48f7ea-f2d3-428a-88cc-c7469a6ce5fa" />
+
+
 
 ---
 
