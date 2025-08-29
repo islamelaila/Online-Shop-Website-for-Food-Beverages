@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMarket - Premium Food & Beverages</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>FreshMarket</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="cart.html" class="nav-link">Cart</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Premium Food & Beverages</h1>
+                <p>Discover our curated selection of artisanal foods and craft beverages, sourced from the finest producers around the world.</p>
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://www.myprotein.com.my/images?url=https://blogscdn.thehut.net/app/uploads/sites/614/2021/05/calorie-deficit-feature-min_1607603665_1624442458.jpg&auto=avif&width=1200&fit=crop" alt="Fresh organic produce">
+            </div>
+        </section>
+
+        <section class="featured-categories">
+            <div class="container">
+                <h2 class="section-title">Featured Categories</h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <img src="https://www.exoticgroup.mu/media/v0zciqj2/1.jpg?anchor=center&mode=crop&width=681&height=560&rnd=133724395564900000" alt="Artisan Coffee">
+                        <div class="category-info">
+                            <h3>Artisan Coffee</h3>
+                            <p>Premium roasted beans from around the world</p>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://s.abcnews.com/images/GMA/organic-produce-01-sh-iwb-220810_1660138683424_hpMain.jpg" alt="Organic Produce">
+                        <div class="category-info">
+                            <h3>Organic Produce</h3>
+                            <p>Fresh, locally sourced organic fruits and vegetables</p>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://carst.com/wp-content/uploads/2024/01/colour-in-non-alcoholic-beverages.jpg" alt="Craft Beverages">
+                        <div class="category-info">
+                            <h3>Craft Beverages</h3>
+                            <p>Artisanal drinks and specialty beverages</p>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://www.pittmandavis.com/images/xl/PD24-SST.jpg?v=3" alt="Gourmet Snacks">
+                        <div class="category-info">
+                            <h3>Gourmet Snacks</h3>
+                            <p>Handcrafted snacks and artisanal treats</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <p>"The quality of products is exceptional. Fresh, organic, and delivered with care."</p>
+                        <cite>- Sarah Johnson</cite>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Best coffee I've ever tasted. The artisan roasters really know their craft."</p>
+                        <cite>- Michael Chen</cite>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Fast delivery and amazing customer service. Highly recommended!"</p>
+                        <cite>- Emma Davis</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FreshMarket</h3>
+                    <p>Your trusted source for premium food and beverages.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@freshmarket.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshMarket. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

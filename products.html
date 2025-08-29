@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - FreshMarket</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>FreshMarket</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="products.html" class="nav-link active">Products</a></li>
+                    <li><a href="cart.html" class="nav-link">Cart</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Products</h1>
+                <p>Discover our premium selection of artisanal foods and craft beverages</p>
+            </div>
+        </section>
+
+        <section class="products">
+            <div class="container">
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-category="all">All Products</button>
+                    <button class="filter-btn" data-category="coffee">Coffee</button>
+                    <button class="filter-btn" data-category="beverages">Beverages</button>
+                    <button class="filter-btn" data-category="snacks">Snacks</button>
+                    <button class="filter-btn" data-category="produce">Produce</button>
+                </div>
+
+                <div class="products-grid">
+                    <div class="product-card" data-category="coffee">
+                        <div class="product-image">
+                            <img src="https://www.coffeebean.com/cdn/shop/files/E-Comm_CoffeeBagVisuals_16oz_131124-05.png?v=1731994063" alt="Ethiopian Single Origin Coffee">
+                            <div class="product-badge">Premium</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Ethiopian Single Origin</h3>
+                            <p>Rich, fruity notes with hints of chocolate</p>
+                            <div class="product-price">$24.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="beverages">
+                        <div class="product-image">
+                            <img src="https://www.evolutionfresh.com/wp-content/uploads/2022/08/EVL-ProductPage_OrganicEssentialGreens-KeyVisual.jpg" alt="Cold Pressed Juice">
+                        </div>
+                        <div class="product-info">
+                            <h3>Cold Pressed Green Juice</h3>
+                            <p>Fresh kale, spinach, and apple blend</p>
+                            <div class="product-price">$8.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="snacks">
+                        <div class="product-image">
+                            <img src="https://lindtonlineshop.co.za/wp-content/uploads/2020/08/POST_093A2538.jpg" alt="Artisan Chocolate">
+                            <div class="product-badge">New</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Dark Chocolate 85%</h3>
+                            <p>Single origin cacao from Ecuador</p>
+                            <div class="product-price">$12.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="produce">
+                        <div class="product-image">
+                            <img src="https://flamingoestate.com/cdn/shop/files/FlamingoEstate_hdavison8297.jpg?v=1716329631&width=800" alt="Organic Avocados">
+                        </div>
+                        <div class="product-info">
+                            <h3>Organic Avocados</h3>
+                            <p>Hass avocados, perfectly ripe</p>
+                            <div class="product-price">$6.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="coffee">
+                        <div class="product-image">
+                            <img src="https://serawild.coffee/wp-content/uploads/2024/09/SWCROAST.png" alt="French Roast Coffee">
+                        </div>
+                        <div class="product-info">
+                            <h3>French Roast Blend</h3>
+                            <p>Bold and smoky with caramelized notes</p>
+                            <div class="product-price">$19.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="beverages">
+                        <div class="product-image">
+                            <img src="https://introfoods.com/wp-content/uploads/2021/10/Atomic-Ginger-Productpicture-Shop-2-1.jpg" alt="Kombucha">
+                        </div>
+                        <div class="product-info">
+                            <h3>Ginger Kombucha</h3>
+                            <p>Probiotic fermented tea with fresh ginger</p>
+                            <div class="product-price">$4.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="snacks">
+                        <div class="product-image">
+                            <img src="https://www.personalizationmall.com/cat_image/600/45228-122485-231109090808.jpg" alt="Mixed Nuts">
+                        </div>
+                        <div class="product-info">
+                            <h3>Premium Mixed Nuts</h3>
+                            <p>Roasted almonds, cashews, and walnuts</p>
+                            <div class="product-price">$15.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="produce">
+                        <div class="product-image">
+                            <img src="https://nuttygritties.com/cdn/shop/files/Artboard30_800x.png?v=1713155736" alt="Organic Berries">
+                            <div class="product-badge">Sale</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Mixed Berry Pack</h3>
+                            <p>Fresh strawberries, blueberries, and raspberries</p>
+                            <div class="product-price">$9.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="beverages">
+                        <div class="product-image">
+                            <img src="https://i5.walmartimages.com/seo/Traditional-Medicinal-Chamomile-Herbal-Tea-Bags-16-Count_a7f4efe7-299b-40c7-a5fc-82933479d623.eb3903269e3070628449817c3e3f4c0f.jpeg" alt="Herbal Tea">
+                        </div>
+                        <div class="product-info">
+                            <h3>Chamomile Herbal Tea</h3>
+                            <p>Soothing organic chamomile flowers</p>
+                            <div class="product-price">$13.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="Produce">
+                        <div class="product-image">
+                            <img src="https://simplehomeedit.com/wp-content/uploads/2022/10/Granola-2.webp" alt="Granola">
+                        </div>
+                        <div class="product-info">
+                            <h3>Homemade Granola</h3>
+                            <p>Oats, honey, nuts, and dried fruits</p>
+                            <div class="product-price">$11.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="coffee">
+                        <div class="product-image">
+                            <img src="https://www.thes-traditions.com/3912-large_default/coffee-italian-blend.jpg" alt="Espresso Beans">
+                        </div>
+                        <div class="product-info">
+                            <h3>Italian Espresso Beans</h3>
+                            <p>Traditional Italian roast for perfect espresso</p>
+                            <div class="product-price">$22.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="produce">
+                        <div class="product-image">
+                            <img src="https://gardenerspath.com/wp-content/uploads/2020/07/What-Is-an-Heirloom-Tomato-FB.jpg" alt="Heirloom Tomatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3>Heirloom Tomatoes</h3>
+                            <p>Colorful varieties bursting with flavor</p>
+                            <div class="product-price">$7.99</div>
+                            <button class="btn btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FreshMarket</h3>
+                    <p>Your trusted source for premium food and beverages.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@freshmarket.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshMarket. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Product filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(button => button.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const category = btn.getAttribute('data-category');
+
+                productCards.forEach(card => {
+                    if (category === 'all' || card.getAttribute('data-category') === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
